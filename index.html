@@ -132,16 +132,17 @@ input[type=file]{border-radius:14px}
 .publish button.link{background:none;border:0;padding:0;font-size:13px}
 details.panel summary{font-size:17px}
 footer>a{display:block}
-.tiles2{display:grid;grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:8px;width:100%}
+.tiles2{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;width:100%}
 .tile{display:flex;flex-direction:column;align-items:center;gap:4px;padding:8px 4px;text-decoration:none;color:var(--cream);text-align:center;font-weight:700;overflow-wrap:anywhere;border-radius:14px}
 .tile:hover{background:#242f58}
-.tile svg{width:58px;height:58px;fill:var(--pink)}
+.tile{font-size:19px}
+.tile svg{width:132px;height:132px;max-width:100%;fill:var(--pink)}
 .tile.folder svg{fill:#ffc2da}
 #listLinks{display:block}
 #listLinks h2{text-align:center;margin:6px 0}
 #listLinks a.back{display:inline-block;color:var(--pink)}
 .tabs{flex-wrap:wrap}
-.tabs a{flex:1 1 30%}
+.tabs a{flex:1 1 22%}
 .tile svg,.tile.folder svg{fill:#fff}
 button.fold{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;margin:8px 0 4px;background:none;border:0;border-bottom:2px solid #333f70;border-radius:0;color:var(--cream);font-weight:700;padding:6px}
 button.fold[hidden]{display:none}
@@ -155,6 +156,32 @@ h3.chev{cursor:pointer}
 .panel.shut>:not(h3){display:none!important}
 .copyRow .sell{grid-column:-2/-1;align-self:end}
 #setList .panel,#soldSets .panel{margin-top:8px}
+.trade{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;background:#ffe3ef;border-radius:24px;padding:12px 8px;margin:12px auto;max-width:620px}
+.trade .side{min-width:0;text-align:center}
+.trade input{background:transparent;border:0;border-bottom:2px dashed #ff9cc4;border-radius:0;color:#d63f7f;font-weight:700;text-align:center;padding:2px;margin-bottom:6px;color-scheme:light}
+.trade input::placeholder{color:#e98ab2}
+.trade .cells{display:grid;grid-template-columns:repeat(3,1fr);gap:3px;background:#ff8fbd;border-radius:12px;padding:4px}
+.trade .cell{position:relative;aspect-ratio:1;background:#ffc2da;border-radius:8px;overflow:hidden}
+.trade .cell>*{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;width:100%;height:100%;padding:0;margin:0;border:0;border-radius:8px;background:none;color:#a8235c;font-weight:700;font-size:12px;text-decoration:none}
+.trade .cell img{width:100%;height:100%;object-fit:contain}
+.trade .cell .plus{font-size:26px;font-weight:400;color:#d63f7f}
+.trade .cell i{position:absolute;top:0;right:4px;font-style:normal;color:#d63f7f}
+.trade small{display:block;color:#d63f7f;margin-top:4px}
+.trade .swap{display:flex;flex-direction:column;align-items:center;color:#ef5f9b;font-size:13px}
+.trade .swap svg{width:38px;height:38px;fill:#ff7fae}
+.found{display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:8px;margin-top:8px}
+.found button{display:flex;flex-direction:column;align-items:center;gap:2px;border-radius:16px;padding:6px}
+.found img{width:64px;height:64px;object-fit:contain}
+.bigArt{max-width:360px;margin:0 auto 10px}
+#otherValue{font-weight:700;color:#ffc2da}
+.bigTiles,#tradeList{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-top:14px}
+.tradeTile{display:flex;flex-direction:column;gap:6px;background:var(--panel);border:2px solid #333f70;border-radius:24px;padding:12px;text-align:center;text-decoration:none;color:var(--cream)}
+.tradeTile:hover{border-color:#ffc2da}
+.collage{display:grid;gap:4px;aspect-ratio:1;grid-auto-rows:1fr}
+.collage[data-n="2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+.collage[data-n="3"]{grid-template-columns:repeat(3,minmax(0,1fr))}
+.collage>span{display:flex;align-items:center;justify-content:center;background:#ffe3ef;color:#a8235c;border-radius:14px;overflow:hidden;min-height:0;font-weight:700}
+.collage img{width:100%;height:100%;object-fit:contain}
 </style>
 <style>.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;max-width:520px;margin:8vh auto}
 .tiles a{display:grid;place-items:center;aspect-ratio:1;border-radius:24px;background:#1b2445;border:2px solid #333f70;color:#ffc2da;font-size:28px;font-weight:700;text-decoration:none;text-align:center;padding:10px}
